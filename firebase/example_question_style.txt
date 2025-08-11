@@ -1,0 +1,58 @@
+Hier sind drei Fragen im richtigen Format basierend auf dem gegebenen Kontext zum Thema „CSM foundational data model“:
+
+
+```json
+[
+  {
+    "text": "Which plugin is required before activating the 'Customer Data Models for B2B2C' plugin in ServiceNow CSM?",
+    "answers": [
+      {"text": "Customer Service Install Base Management (com.snc.install_base)", "isCorrect": true},
+      {"text": "Customer Service Core Plugin", "isCorrect": false},
+      {"text": "Case Management Core", "isCorrect": false},
+      {"text": "Customer Service with Advanced Work Assignment", "isCorrect": false},
+      {"text": "Customer Central Portal Plugin", "isCorrect": false}
+    ],
+    "explanation": "<div><p>The 'Customer Data Models for B2B2C' plugin (com.sn_csm_b2b_consumers) enables B2B2C support in ServiceNow CSM, including demo data and relevant roles. However, before installing this plugin, it is required that the 'Customer Service Install Base Management' plugin (com.snc.install_base) is already active. This prerequisite ensures that related tables and components like Sold Products and Install Base Items function correctly.</p></div>",
+    "level": "Medium",
+    "advanced": false,
+    "category": "",
+    "categoryCSM": "CSM foundational data model",
+    "usage": ["CIS-CSM"],
+    "pictures": []
+  },
+  {
+    "text": "What roles are introduced by the 'Customer Data Models for B2B2C' plugin?",
+    "answers": [
+      {"text": "account consumer", "isCorrect": true},
+      {"text": "account consumer agent", "isCorrect": true},
+      {"text": "customer support agent", "isCorrect": false},
+      {"text": "B2B2C admin", "isCorrect": false},
+      {"text": "consumer", "isCorrect": true}
+    ],
+    "explanation": "<div><p>When the 'Customer Data Models for B2B2C' plugin is activated, it introduces specific roles tailored for supporting consumers in the B2B2C model. These roles include:</p><ul><li><strong>account consumer</strong>: representing the individual consumer entity.</li><li><strong>account consumer agent</strong>: responsible for assisting consumers.</li><li><strong>consumer</strong>: assigned automatically to new consumers.</li></ul><p>These roles help define access and responsibilities in multi-level customer service scenarios.</p></div>",
+    "level": "Medium",
+    "advanced": false,
+    "category": "",
+    "categoryCSM": "CSM foundational data model",
+    "usage": ["CIS-CSM"],
+    "pictures": []
+  },
+  {
+    "text": "Which business models are supported by ServiceNow CSM customer data models?",
+    "answers": [
+      {"text": "Business-to-Consumer (B2C)", "isCorrect": true},
+      {"text": "Business-to-Business (B2B)", "isCorrect": true},
+      {"text": "Business-to-Business-to-Consumer (B2B2C)", "isCorrect": true},
+      {"text": "Business-to-Employee (B2E)", "isCorrect": false},
+      {"text": "Business-to-Business-to-Employee (B2B2E)", "isCorrect": true}
+    ],
+    "explanation": "<div><p>ServiceNow CSM supports multiple business models through its customer data configurations. These models define how services are structured and to whom they are offered. Supported models include:</p><ul><li><strong>B2C</strong> – Serving individual customers.</li><li><strong>B2B</strong> – Serving entire organizations.</li><li><strong>B2B2C</strong> – Serving an organization’s customers.</li><li><strong>B2B2E</strong> – Serving an organization’s employees for personal use.</li></ul><p>Understanding and selecting the appropriate model is critical for aligning ServiceNow CSM with business objectives.</p></div>",
+    "level": "Easy",
+    "advanced": false,
+    "category": "",
+    "categoryCSM": "CSM foundational data model",
+    "usage": ["CIS-CSM"],
+    "pictures": []
+  }
+]
+```

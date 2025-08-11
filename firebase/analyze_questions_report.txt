@@ -1,0 +1,188 @@
+--- Übersicht der Firestore-Collection 'questions' (1551 Dokumente) ---
+
+Key: advanced
+  Typen (Anzahl Vorkommen): bool (5)
+  Beispielwerte:
+    true
+    true
+    true
+    true
+    true
+
+Key: answers
+  Typen (Anzahl Vorkommen): list (1551)
+  Beispielwerte:
+    [{"text": "Reports display data trends over time, while Performance Analytics shows the current state of platform data", "isCorrect": false}, {"text": "Reports display the current state of platform data, while Performance Analytics provides information about performance iteratively over time.", "isCorrect": true}, {"text": "Reports are used for exporting data, while Performance Analytics is used for importing data", "isCorrect": false}, {"text": "Reports can only be shared privately, while Performance Analytics can be shared globally", "isCorrect": false}]
+    [{"text": "When you need to execute client-side scripts on form load.", "isCorrect": false}, {"text": "When you need to perform aggregate operations like COUNT, SUM, MIN, or MAX on records.", "isCorrect": true}, {"text": "When you need to create a new table in the database.", "isCorrect": false}, {"text": "When you want to directly manipulate UI elements.", "isCorrect": false}]
+    [{"text": "The compliance manager closes the issue immediately.", "isCorrect": false}, {"text": "The compliance manager assigns the issue to the risk manager.", "isCorrect": false}, {"text": "The compliance manager reviews the triage issue and confirms its status.", "isCorrect": true}, {"text": "The compliance manager escalates the issue to the audit team.", "isCorrect": false}, {"text": "The compliance manager deletes the issue.", "isCorrect": false}]
+    [{"text": "The incoming email must be from a verified domain.", "isCorrect": false}, {"text": "The incoming email type matches the inbound action type.", "isCorrect": true}, {"text": "The watermark or record number matches a record on the target table.", "isCorrect": true}, {"text": "The inbound action Conditions evaluate to true.", "isCorrect": true}, {"text": "All emails received by ServiceNow trigger an Inbound Email Action.", "isCorrect": false}]
+    [{"text": "The control must have a unique name manually assigned", "isCorrect": false}, {"text": "The control inherits its entity association", "isCorrect": true}, {"text": "The control inherits its entity class", "isCorrect": false}, {"text": "The control inherits the control objective's name and description", "isCorrect": true}, {"text": "The control is linked to the Compliance Score module", "isCorrect": false}, {"text": "The controls lifecycle is now linked to the Control Objective's lifecycle", "isCorrect": false}]
+  Beispiel-Array-Elemente:
+    {"text": "Reports display data trends over time, while Performance Analytics shows the current state of platform data", "isCorrect": false}
+    {"text": "Reports display the current state of platform data, while Performance Analytics provides information about performance iteratively over time.", "isCorrect": true}
+    {"text": "Reports are used for exporting data, while Performance Analytics is used for importing data", "isCorrect": false}
+    {"text": "Reports can only be shared privately, while Performance Analytics can be shared globally", "isCorrect": false}
+    {"text": "When you need to execute client-side scripts on form load.", "isCorrect": false}
+
+Key: category
+  Typen (Anzahl Vorkommen): str (576)
+  Beispielwerte:
+    Metrics
+    Platform Configuration
+    Platform Configuration
+    Service Portfolio Management
+    
+
+Key: categoryAPM
+  Typen (Anzahl Vorkommen): str (61)
+  Beispielwerte:
+    Introduction
+    Technology Portfolio Management
+    Fundamentals
+    Advanced Rationalization
+    Advanced Rationalization
+
+Key: categoryCAD
+  Typen (Anzahl Vorkommen): str (363)
+  Beispielwerte:
+    Performance Considerations
+    Designing and Creating an Application
+    Integration
+    Application User Interface
+    Application Automation
+
+Key: categoryCSA
+  Typen (Anzahl Vorkommen): str (207)
+  Beispielwerte:
+    Intro to Scripting & Application Tools
+    Self-Service & Process Automation
+    Collaboration
+    Database Administration
+    Self-Service & Process Automation
+
+Key: categoryGRC
+  Typen (Anzahl Vorkommen): str (451)
+  Beispielwerte:
+    Issue Management
+    Entity Scoping
+    Entity Scoping
+    Risk & Implementation Approach
+    Issue Management
+
+Key: categorySPM
+  Typen (Anzahl Vorkommen): str (140)
+  Beispielwerte:
+    Idea & Demand Configuration
+    Project Management Configuration
+    Idea & Demand Configuration
+    Project Management Configuration
+    Idea & Demand Configuration
+
+Key: createdAt
+  Typen (Anzahl Vorkommen): DatetimeWithNanoseconds (1545)
+  Beispielwerte:
+    2024-05-20T12:30:56.123000+00:00
+    2024-09-10T14:06:54.016000+00:00
+    2024-10-17T15:21:25.281000+00:00
+    2024-05-12T20:34:06.705000+00:00
+    2024-12-07T13:11:54.023000+00:00
+
+Key: explanation
+  Typen (Anzahl Vorkommen): str (1473)
+  Beispielwerte:
+    <div>
+    <p>The primary difference between reports and Performance Analytics in ServiceNow is:</p>
+    <ul>
+        <li><strong>Reports:</strong> Reports display the current state of platform data. They provide a snapshot of data at a particular point in time, allowing users to see the latest information available in the system.</li>
+        <li><strong>Performance Analytics:</strong> Performance Analytics provides information about performance iteratively over time. It allows users to track and analyze data trends, measure performance against targets, and gain insights into how metrics change over time.</li>
+    </ul>
+    <p>Understanding this distinction helps users choose the right tool for their data analysis needs, whether they require a real-time snapshot or an analysis of trends over a period.</p>
+</div>
+    <div><p><strong>Summary:</strong> GlideAggregate is used for performing aggregate operations, such as counting rows, summing values, or finding minimum/maximum values, which are not directly possible with standard GlideRecord methods.</p><p><strong>Performance Benefit:</strong> It optimizes data retrieval by processing aggregation directly in the database, reducing server-side processing time.</p></div>
+    <div><p><strong>Explanation:</strong> During the 'Review' stage, the compliance manager is responsible for assessing the triage issue, confirming whether it is an actionable risk event, or closing it if deemed non-actionable. Possible states at this stage include:</p><ul><li>Confirmed for action.</li><li>Closed as non-actionable.</li><li>Assigned for long-term tracking.</li></ul></div>
+    <p>&lt;p&gt;asdas&lt;/p&gt;</p>
+    <div><p><strong>Explanation:</strong></p><p>By default, when the "Inherit from control objective" option is enabled, the control inherits the name and description of the associated control objective. Additionally, the control is automatically associated with the relevant entity defined in the objective. Manual assignment of unique names is not required unless the inherit option is disabled.</p><table><thead><tr><th>Behavior</th><th>Impact</th></tr></thead><tbody><tr><td>Enabled</td><td>Inherits name, description, and entity association from the objective</td></tr><tr><td>Disabled</td><td>Allows manual customization of name and description</td></tr></tbody></table></div>
+
+Key: id
+  Typen (Anzahl Vorkommen): str (430)
+  Beispielwerte:
+    075FUzy68m9X51UqGbqt
+    0Cty2BAHzwj1DaWkbEzu
+    0QjboOo4an89KvpA4w4o
+    0SO7wPAFfVRb0HLjDgcK
+    0tJzruT16euQQUyV9sWt
+
+Key: inactive
+  Typen (Anzahl Vorkommen): bool (1548)
+  Beispielwerte:
+    false
+    false
+    false
+    false
+    false
+
+Key: level
+  Typen (Anzahl Vorkommen): str (1520)
+  Beispielwerte:
+    Easy
+    Medium
+    Hard
+    Medium
+    Medium
+
+Key: pictures
+  Typen (Anzahl Vorkommen): list (570)
+  Beispielwerte:
+    []
+    []
+    []
+    []
+    [{"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FSPM.jpg?alt=media&token=3e81a290-3bd1-4a30-8505-142e365870fd", "keywords": ["Standard portfolio structure taxonomy: https://docs.servicenow.com/bundle/washingtondc-it-service-management/page/product/service-portfolio-management2/concept/SPM2-taxonomy.html"]}]
+  Beispiel-Array-Elemente:
+    {"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FSPM.jpg?alt=media&token=3e81a290-3bd1-4a30-8505-142e365870fd", "keywords": ["Standard portfolio structure taxonomy: https://docs.servicenow.com/bundle/washingtondc-it-service-management/page/product/service-portfolio-management2/concept/SPM2-taxonomy.html"]}
+    {"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FBildschirmfoto%202024-10-14%20um%2001.09.46.png?alt=media&token=8fd7f91f-b135-4f21-afde-15474cba7054", "keywords": ["Authority Control Objective 1"]}
+    {"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FBildschirmfoto%202024-10-14%20um%2001.10.51.png?alt=media&token=4249d38c-29ab-4f6e-96c1-33fa57efe709", "keywords": ["Authority Control Objective 2"]}
+    {"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FBildschirmfoto%202024-10-14%20um%2001.12.01.png?alt=media&token=7cce1201-58da-4fff-a225-d11187c4ac42", "keywords": ["Authority Control Objective 3"]}
+    {"url": "https://firebasestorage.googleapis.com/v0/b/quizzmaster-43866.appspot.com/o/questions%2FBildschirmfoto%202024-10-14%20um%2001.13.31.png?alt=media&token=55813229-3309-49c2-b343-5c89f45defff", "keywords": ["Authority Control Objective 5"]}
+
+Key: subcategory
+  Typen (Anzahl Vorkommen): str (11)
+  Beispielwerte:
+    
+    
+    
+    Problem Properties
+    Dynamic CI Groups
+
+Key: supervised
+  Typen (Anzahl Vorkommen): bool (267)
+  Beispielwerte:
+    false
+    true
+    true
+    true
+    true
+
+Key: text
+  Typen (Anzahl Vorkommen): str (1551)
+  Beispielwerte:
+    What is the primary difference between reports and Performance Analytics in ServiceNow?
+    When would you use the GlideAggregate class over standard GlideRecord?
+    What role does the compliance manager play during the 'Review' stage?
+    Which conditions must be met for an Inbound Email Action to execute in ServiceNow?
+    What is the default behavior when creating a control with the 'Inherit from control objective' option enabled?
+
+Key: usage
+  Typen (Anzahl Vorkommen): list (1531), str (20)
+  Beispielwerte:
+    ["CSA"]
+    ["CAD"]
+    ["GRC"]
+    ["CIS-ITSM", "CSA"]
+    ["GRC"]
+  Beispiel-Array-Elemente:
+    CSA
+    CAD
+    GRC
+    CIS-ITSM
+    CSA
